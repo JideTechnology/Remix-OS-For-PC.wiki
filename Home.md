@@ -1,8 +1,9 @@
 ## <a name="home">Welcome to the **Remix-OS-For-PC** wiki!</a>
 
 ### <a name="about-purpose">Remix-OS-For-PC repository = feedback system & troubleshooting center</a>
-
+### Repo is made for both casual and technical users!
 If you have any problems with Remix OS for PC or want to suggest patches, help other users, add feature requests etc. - this is the perfect place for you!
+
 
 We want to provide a great **feedback system** with all issues being **public** and free to comment by all registered GitHub users. 
 
