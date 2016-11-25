@@ -150,7 +150,7 @@ If it's a feature request, be sure to argument why it should be incorporated int
 
 ***
 
-# <a name="getting-log-files">Getting log files (versions newer than 3.0.206)</a>
+# <a name="getting-log-files">Getting log files (works for versions 3.0.207 and newer)</a>
 
 Logs are text files consisting of errors, hardware and software info - all the information very useful in debugging and troubleshooting. **It's essential that you include them in your issues.**
 
