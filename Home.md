@@ -189,14 +189,15 @@ Logs are text files consisting of errors, hardware and software info - all the i
 
 [![Logcat Extreme record](http://i.imgur.com/yvJftr6.png)](http://i.imgur.com/yvJftr6.png)
 
-### <a name="logs-unsuccessful-boot-android">2. Unsuccessful Remix OS boot up</a>
+### <a name="logs-unsuccessful-boot-android">2. Unsuccessful Remix OS boot up - Verbose Mode</a>
 If booting process hangs on:
 - Remix OS Logo
 - "_" in top left corner
 - black screen
 - ANDROID root@remix_x86/_x64 # command line
 
-At boot menu, select and run Verbose Mode entry. In some cases you'll need to enter Advanced Options submenu first.
+### At boot menu, select and run Verbose Mode entry
+In some cases you'll need to enter Advanced Options submenu first.
 
 [![Verbose Mode entry](http://i.imgur.com/T5Wh7vr.png?1)](http://i.imgur.com/T5Wh7vr.png?1)
 
