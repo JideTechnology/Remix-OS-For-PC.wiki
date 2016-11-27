@@ -29,4 +29,4 @@
 
 - **[1. Successful Remix OS boot up](#logs-successful-boot)**
 
-- **[2. Unsuccessful Remix OS boot up](#logs-unsuccessful-boot-android)**
+- **[2. Unsuccessful Remix OS boot up - Verbose Mode](#logs-unsuccessful-boot-android)**
