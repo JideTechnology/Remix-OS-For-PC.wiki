@@ -70,6 +70,8 @@ This will give the issue better recognition and potential higher priority over o
 
 ## <a name="issues-adding">Adding new issues - rules</a>
 
+### &#x1F534; Please follow the guidelines below, otherwise you will be asked to update the issue accordingly.
+
 [![Adding issue](http://i.imgur.com/ztUtxeY.png)](http://i.imgur.com/ztUtxeY.png)
 
 1. **Make up your mind**
@@ -157,7 +159,7 @@ Logs are text files consisting of errors, hardware and software info - all the i
 
 ## Scenarios for log grabbing:
 ###<a name="logs-successful-boot">1. Successful Remix OS boot up</a>
-- **Use logtool.sh script in ALT+F1 terminal:**
+- **Use logtool.sh script in ALT+F1 terminal: (script included with the system)**
     - Use ALT+F1 hotkey to open terminal. If it doesn't work, you need to enable debug terminal in Settings -> Experimental Features
     - Enter command: `sh /system/bin/logtool.sh`
     - All other details will be displayed by the script in terminal output
@@ -165,7 +167,7 @@ Logs are text files consisting of errors, hardware and software info - all the i
 
 [![ALT-F1 logtool script](http://i.imgur.com/JHRdJ4e.png)](http://i.imgur.com/JHRdJ4e.png)
 
-- **or use logtool.sh script in Termux:(requires root permissions)**
+- **or use logtool.sh script in Termux:(requires root permissions)(script included with the system)**
     - Start Termux > select option of choice in Welcome popup 
     - Enter command: `su`
     - Allow Termux root permissions (popup will appear)
