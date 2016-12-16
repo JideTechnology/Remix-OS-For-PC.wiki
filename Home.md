@@ -70,7 +70,9 @@ This will give the issue better recognition and potential higher priority over o
 
 ## <a name="issues-adding">Adding new issues - rules</a>
 
-### &#x1F534; Please follow the guidelines below, otherwise you will be asked to update the issue accordingly.
+### &#x1F534; Most importantly, try and stick to the scheme shown on _New issue_ page.
+
+Please follow the guidelines below, otherwise you will be asked to update the issue accordingly.
 
 [![Adding issue](http://i.imgur.com/ztUtxeY.png)](http://i.imgur.com/ztUtxeY.png)
 
@@ -99,9 +101,14 @@ This will give the issue better recognition and potential higher priority over o
 
   Be specific and substantive, a good title is one step towards getting attention.
 
-  **ALWAYS start your title with the Remix OS for PC version**
+### ALWAYS follow the below template for issue Title:
+  **For hardware/drivers/booting/peripherals/specific-device related issues:**
 
-  **For hardware related issues, ALWAYS add system architecture (32bit or 64bit), device brand and model.**
+  [Remix OS version][Remix OS architecture] Brand Model - problem
+
+  **For software/features/other issues:**
+
+  [Remix OS version][Remix OS architecture <-*optional] Problem
 
   **Examples:**
   * [3.0.206][32bit] Asus T100TA - using microphone freezes and breaks the system
@@ -110,12 +117,9 @@ This will give the issue better recognition and potential higher priority over o
 
 ## <a name="issues-adding-comment">Issue comment</a>
 
-Please describe the issue in detail. Be sure to include:
-- Hardware info if it's relevant (or logs)
-- What happened - what's wrong
-- Steps to reproduce the problem 
-- What you think the correct behaviour should be.
-- **Attach logs - check section [Grabbing log files](#getting-log-files)**
+### &#x1F534; If possible, stick to the scheme shown on _New issue_ page.
+
+- **Remember to attach logs when they might be useful. Read [Grabbing log files](#getting-log-files) to know more**
 - [Attach videos, images or other files you think may be useful](https://help.github.com/articles/file-attachments-on-issues-and-pull-requests/)
 
 These articles on bug reporting may be of use:
