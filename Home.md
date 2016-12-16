@@ -1,7 +1,7 @@
 ## <a name="home">Welcome to the **Remix-OS-For-PC** wiki!</a>
 
 ### <a name="about-purpose">Remix-OS-For-PC repository = feedback system & troubleshooting center</a>
-### Repo is made for both casual and technical users!
+### &#x1F4D8;Repo is made for both casual and technical users!
 If you have any problems with Remix OS for PC or want to suggest patches, help other users, add feature requests etc. - this is the perfect place for you!
 
 
@@ -240,3 +240,7 @@ In some cases you'll need to enter Advanced Options submenu first.
 5. cpuinfo 
 
 Also a more seamless and easy way of giving feedback is on the way - stay tuned!
+
+**Thanks to:**
+* [moman2000](http://forum.xda-developers.com/member.php?u=5674828) - for all the Logtool scripts and Verbose Mode testing!
+* [dpeter99](https://github.com/dpeter99) for throwing a tip on adding issue template
