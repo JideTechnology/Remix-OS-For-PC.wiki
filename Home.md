@@ -61,7 +61,7 @@ It's a very useful tool for determining most popular and important issues. **Be 
 
 ## <a name="issues-commenting-reacting">Commenting and upvoting (reacting)</a>
 
-If you want to share your thoughts on the issue or "sign up" under it - add a comment or a reaction.
+If you want to share your thoughts on the issue or "sign" under it - please add a comment or a reaction.
 
 This will give the issue better recognition and potential higher priority over other issues.
 
