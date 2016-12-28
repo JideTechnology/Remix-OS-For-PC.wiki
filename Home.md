@@ -43,6 +43,7 @@ The issues tab allows you to view a list of issues with information including: a
 ### <a name="issues-sorting">Sorting</a>
 
 ![Sorting issues](http://i.imgur.com/wRFYKZJ.png)
+
 Note that the issues list can also be sorted by: date, number of comments, recent updates, number of reactions.
 It's a very useful tool for determining most popular and important issues. **Be sure to use it!**
 
