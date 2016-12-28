@@ -242,6 +242,8 @@ In some cases you'll need to enter Advanced Options submenu first.
 
 Also a more seamless and easy way of giving feedback is on the way - stay tuned!
 
+***
+
 **Thanks to:**
 * [moman2000](http://forum.xda-developers.com/member.php?u=5674828) - for all the Logtool scripts and Verbose Mode testing!
 * [dpeter99](https://github.com/dpeter99) for throwing a tip on adding issue template
